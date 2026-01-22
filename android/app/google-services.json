@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "400253260856",
+    "project_id": "toolix-2f8a2",
+    "storage_bucket": "toolix-2f8a2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400253260856:android:5e3516976e3053033202cd",
+        "android_client_info": {
+          "package_name": "com.example.toolix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnwnEZd3FU1snaxDEFXxnOq1-UNLRGOV4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
